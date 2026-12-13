@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudySprint - Smart Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>StudySprint</h1>
+        <p>Smart Study Planner</p>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>Welcome to StudySprint!</h2>
+            <p>Track your study. Improve every day.</p>
+        </section>
+
+        <section class="study-form">
+            <h2>Add Study Session</h2>
+
+            <form id="studyForm">
+                <label>Date</label>
+                <input type="date" id="date" required>
+
+                <label>Subject</label>
+                <select id="subject" required>
+                    <option value="">Choose subject</option>
+                    <option>Maths</option>
+                    <option>Science</option>
+                    <option>English</option>
+                    <option>Social Studies</option>
+                    <option>Computer</option>
+                </select>
+
+                <label>Minutes Studied</label>
+                <input type="number" id="minutes"
+                       min="1" step="1" required>
+
+                <label>Confidence (1 to 5)</label>
+                <select id="confidence" required>
+                    <option value="">Choose rating</option>
+                    <option value="1">1 - Very low</option>
+                    <option value="2">2 - Low</option>
+                    <option value="3">3 - Medium</option>
+                    <option value="4">4 - Good</option>
+                    <option value="5">5 - Excellent</option>
+                </select>
+
+                <button type="submit">Add Session</button>
+            </form>
+        </section>
+
+        <section class="dashboard">
+            <h2>Your Dashboard</h2>
+            <div id="dashboard">
+                Your study progress will appear here.
+            </div>
+        </section>
+
+        <section class="history">
+            <h2>Study History</h2>
+            <div id="history"></div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
